@@ -1,0 +1,18 @@
+{
+  "name": "weather-inspection-offline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "高原气象巡检双标签离线攒稿/联网重放协同与备件核销台",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "WIO_TEST_UNREF=1 node --test --expose-gc test/",
+    "test:core": "WIO_TEST_UNREF=1 node --test --expose-gc test/core.test.js",
+    "test:dual": "WIO_TEST_UNREF=1 node --test --expose-gc test/dualtab.test.js",
+    "test:perf": "WIO_TEST_UNREF=1 node --test --expose-gc test/perf.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
